@@ -1,0 +1,213 @@
+/*************************************************************************
+ * Global Styles
+ *************************************************************************/
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F2F5F9;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    width: 85%;
+    margin: 10px auto;
+}
+
+.btn {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/*************************************************************************
+ * Header Section
+ *************************************************************************/
+
+.header-container {
+    background-color: #18487B;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0;
+    margin: 25px auto;
+    border-radius: 20px;
+}
+
+.header-container .role {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.header-nav a {
+    border: 1px solid #848181;
+    border-radius: 20px;
+}
+
+.content-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 20px;
+    border: 1px solid #E2E8F0;
+}
+
+.content-section h2 {
+    color: #0B3D73;
+}
+
+.content-section hr {
+    border: 1px solid #D8ECFF;
+}
+
+.content-section p {
+    padding: 10px 0;
+}
+
+/**********************************************************************
+ * About Section
+ **********************************************************************/
+
+.profile-img-container {
+    width: 15%;
+    display: inline-block;
+}
+
+.profile-img-container img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #E8F3FF;
+    margin-bottom: 20px;
+}
+
+.profile-description {
+    width: 80%;
+    margin: 0 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.profile-description p {
+    color: #475569;
+}
+
+.profile-description strong {
+    color: #0066B3;
+}
+
+.profile-description a {
+    background-color: #0B65AD;
+}
+
+/**********************************************************************
+ * Skills Section
+ **********************************************************************/
+
+.skills-list {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.skill-item {
+    background-color: #F3F7FB;
+    display: inline-block;
+    vertical-align: top;
+    border: 1px solid #DBEAFE;
+    border-radius: 20px;
+    width: 22%;
+    padding: 22px;
+    margin: 10px;
+}
+
+.skill-item h3 {
+    color: #18487B;
+    padding: 10px 0;
+}
+
+.skill-item p {
+    padding: 5px 0;
+    min-height: 40px;
+}
+
+/*************************************************************************
+ * Experience Section
+ *************************************************************************/
+
+.experience-item {
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #0B65AD;
+    border-radius: 12px;
+    margin: 20px 0;
+    padding: 30px;
+}
+
+.experience-icon {
+    display: inline-block;
+    width: 10%;
+}
+
+.experience-icon img {
+    width: 100%;
+    border-radius: 12%;
+    border: 1px solid #efe1e1;
+    padding: 10px;
+}
+
+.experience-info {
+    display: inline-block;
+    width: 80%;
+    vertical-align: top;
+    margin-left: 20px;
+}
+
+.experience-info .company-name {
+    color: #18487B;
+    font-weight: bold;
+}
+
+/*************************************************************************
+ * Contact Section
+ *************************************************************************/
+
+.contact-section {
+    background-color: #18487B;
+    color: #ffffff;
+}
+
+.contact-section hr {
+    border-color: #4C7298;
+}
+
+.contact-section h2 {
+    color: #ffffff;
+}
+
+.contact-section a {
+    background-color: #305B88;
+}
+
+/*************************************************************************
+ * Footer Section
+ *************************************************************************/
+
+footer {
+    background-color: #071A35;
+    color: #FFFFFF;
+    border-radius: 14px;
+    text-align: center;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+footer span {
+    color: #7BC8FF;
+    font-weight: bold;
+}
